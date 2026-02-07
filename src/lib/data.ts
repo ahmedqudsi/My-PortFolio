@@ -94,9 +94,9 @@ export const skillsData = {
       name: 'Programming Languages',
       skills: [
         { name: 'Python', level: 92 },
-        { name: 'JavaScript', level: 68 },
+        { name: 'JavaScript', level: 48 },
         { name: 'TypeScript', level: 57 },
-        { name: 'SQL', level: 63 },
+        { name: 'SQL', level: 45 },
       ],
     },
     {
