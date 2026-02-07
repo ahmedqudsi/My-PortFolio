@@ -2,11 +2,12 @@
 
 import { skillsData } from '@/lib/data';
 import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from '@/components/ui/tabs';
+import { Card, CardContent } from '@/components/ui/card';
 
 const SkillCircle = ({ name, level }: { name: string; level: number }) => (
   <div className="group flex cursor-pointer flex-col items-center gap-4 text-center">
@@ -18,13 +19,17 @@ const SkillCircle = ({ name, level }: { name: string; level: number }) => (
         }deg, hsl(var(--muted)) ${level * 3.6}deg)`,
       }}
     >
-      <div className="absolute flex h-[110px] w-[110px] items-center justify-center rounded-full bg-card">
-        <span className="text-2xl font-bold text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-          {level}%
-        </span>
+      <div className="absolute flex h-[110px] w-[110px] items-center justify-center rounded-full bg-card transition-colors duration-300 group-hover:bg-card/80">
+        <div className="absolute flex h-full w-full items-center justify-center rounded-full opacity-100 transition-opacity duration-300 group-hover:opacity-0">
+          <span className="max-w-[100px] px-2 font-semibold text-foreground">
+            {name}
+          </span>
+        </div>
+        <div className="absolute flex h-full w-full items-center justify-center rounded-full opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          <span className="text-3xl font-bold text-primary">{level}%</span>
+        </div>
       </div>
     </div>
-    <p className="font-semibold text-foreground transition-colors duration-300 group-hover:text-accent">{name}</p>
   </div>
 );
 
@@ -41,27 +46,42 @@ export function Skills() {
           </p>
         </div>
 
-        <div className="mt-16 space-y-12">
-          {skillsData.categories.map((category) => (
-            <Card key={category.name} className="overflow-hidden bg-card/50">
-              <CardHeader>
-                <CardTitle className="text-center text-xl font-semibold text-primary sm:text-2xl">
-                  {category.name}
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="grid grid-cols-2 justify-items-center gap-x-4 gap-y-8 sm:grid-cols-3 md:grid-cols-4">
-                  {category.skills.map((skill) => (
-                    <SkillCircle
-                      key={skill.name}
-                      name={skill.name}
-                      level={skill.level}
-                    />
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-          ))}
+        <div className="mt-16 flex justify-center">
+          <Tabs
+            defaultValue={skillsData.categories[0].name}
+            className="w-full max-w-5xl"
+          >
+            <div className="flex justify-center">
+              <TabsList className="grid w-full max-w-3xl grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+                {skillsData.categories.map((category) => (
+                  <TabsTrigger
+                    key={category.name}
+                    value={category.name}
+                    className="text-xs sm:text-sm"
+                  >
+                    {category.name}
+                  </TabsTrigger>
+                ))}
+              </TabsList>
+            </div>
+            {skillsData.categories.map((category) => (
+              <TabsContent key={category.name} value={category.name}>
+                <Card className="mt-6 border-none bg-transparent shadow-none">
+                  <CardContent className="p-2 sm:p-6">
+                    <div className="grid grid-cols-2 justify-items-center gap-x-4 gap-y-10 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+                      {category.skills.map((skill) => (
+                        <SkillCircle
+                          key={skill.name}
+                          name={skill.name}
+                          level={skill.level}
+                        />
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              </TabsContent>
+            ))}
+          </Tabs>
         </div>
       </div>
     </section>
