@@ -38,10 +38,9 @@ export function Projects() {
                     <Image
                       src={project.image.imageUrl}
                       alt={project.image.description}
-                      width={600}
-                      height={400}
+                      fill
                       data-ai-hint={project.image.imageHint}
-                      className="h-full w-full object-cover"
+                      className="object-cover"
                     />
                   </div>
                 )}
