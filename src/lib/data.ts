@@ -102,12 +102,12 @@ export const skillsData = {
     {
       name: 'Web Development',
       skills: [
-        { name: 'React', level: 91 },
-        { name: 'Next.js', level: 88 },
-        { name: 'Node.js', level: 82 },
+        { name: 'React', level: 94 },
+        { name: 'Next.js', level: 43 },
+        { name: 'Node.js', level: 41 },
         { name: 'Django', level: 84 },
-        { name: 'HTML', level: 96 },
-        { name: 'CSS', level: 93 },
+        { name: 'HTML', level: 98 },
+        { name: 'CSS', level: 95 },
       ],
     },
     {
