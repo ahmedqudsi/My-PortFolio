@@ -24,8 +24,8 @@ const profileImage = PlaceHolderImages.find(
 
 export const heroData = {
   name: 'Ahmed Qudsi Ghouse Ali Khan',
-  title: 'Software Developer & AI Enthusiast',
-  bio: 'A software developer and AI enthusiast specializing in full-stack development and machine learning, with a passion for creating innovative solutions.',
+  title: 'AIML Developer',
+  bio: 'An AIML developer specializing in full-stack development and machine learning, with a passion for creating innovative solutions.',
   profileImage,
   socials: [
     {
