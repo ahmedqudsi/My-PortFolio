@@ -3,19 +3,19 @@
     {
       "id": "neurocare-project",
       "description": "Screenshot of the NeuroCare application interface.",
-      "imageUrl": "/images/Neuro%20Pic/Neuro.png",
+      "imageUrl": "/images/Neuro/Neuro.png",
       "imageHint": "brain network"
     },
     {
       "id": "recsys-project",
       "description": "Visual representation of the recommendation system logic.",
-      "imageUrl": "/images/reccomendpic/rec.png",
+      "imageUrl": "/images/recommend/rec.png",
       "imageHint": "data graph"
     },
     {
       "id": "profile-picture",
       "description": "Ahmed Qudsi profile picture",
-      "imageUrl": "/images/profile%20pic/qudsi%20Photo.jpeg",
+      "imageUrl": "/images/profile/Qudsi.jpeg",
       "imageHint": "professional man"
     }
   ]
