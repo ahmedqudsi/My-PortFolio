@@ -122,8 +122,8 @@ export const skillsData = {
     {
       name: 'Databases, Cloud & DevOps',
       skills: [
-        { name: 'MySQL', level: 88 },
-        { name: 'NoSQL', level: 73 },
+        { name: 'MySQL', level: 91 },
+        { name: 'NoSQL', level: 38 },
         { name: 'Firebase', level: 86 },
         { name: 'AWS', level: 72 },
         { name: 'Git & GitHub', level: 94 },
