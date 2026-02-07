@@ -46,7 +46,7 @@ export const experienceData = {
   icon: Briefcase,
   company: 'Axis Technologies',
   role: 'AIML Developer',
-  duration: 'Nov 2025 - Present',
+  duration: 'Nov 2023 - Present',
   description:
     'Designed and implemented an end-to-end NLP pipeline for harmful language classification using Python and classical machine learning algorithms.',
   contributions: [
