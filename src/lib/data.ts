@@ -67,7 +67,7 @@ export const projectsData = {
       description:
         'A web application for neurological health monitoring, utilizing ML models to predict potential risks based on user-input data.',
       technologies: ['TypeScript', 'React', 'Firebase', 'Python', 'ML'],
-      githubUrl: 'https://github.com',
+      githubUrl: 'https://github.com/ahmedqudsi/NeuroCare',
       image: neuroCareImage,
     },
     {
@@ -75,7 +75,7 @@ export const projectsData = {
       description:
         'A content-based recommendation engine built with Python, providing personalized suggestions based on user preferences.',
       technologies: ['Python', 'Pandas', 'Scikit-learn', 'MySQL'],
-      githubUrl: 'https://github.com',
+      githubUrl: 'https://github.com/ahmedqudsi/Recommendation-System',
       image: recSysImage,
     },
   ],
