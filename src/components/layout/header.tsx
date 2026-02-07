@@ -77,13 +77,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button asChild>
-            <Link href={heroData.cta.href}>
-              {heroData.cta.text}
-              <BrainCircuit className="ml-2 h-4 w-4" />
-            </Link>
-          </Button>
-
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>

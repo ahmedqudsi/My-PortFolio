@@ -1,4 +1,5 @@
 import { achievementsData } from '@/lib/data';
+import { Trophy } from 'lucide-react';
 
 export function Achievements() {
   return (
@@ -19,7 +20,7 @@ export function Achievements() {
               <div key={achievement.title} className="py-8">
                 <div className="flex items-center gap-x-4">
                   <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-primary/10">
-                    <achievement.icon
+                    <Trophy
                       className="h-6 w-6 text-primary"
                       aria-hidden="true"
                     />

@@ -34,24 +34,22 @@ export const heroData = {
       icon: Linkedin,
     },
   ],
-  cta: {
-    text: 'AI Resume Analyzer',
-    href: '/resume-analyzer',
-  },
 };
 
 export const experienceData = {
   title: 'Professional Experience',
   icon: Briefcase,
   company: 'Axis Technologies',
-  role: 'Software Developer Intern',
-  duration: 'June 2023 - August 2023',
+  role: 'AIML Developer',
+  duration: 'Nov 2025 - Present',
   description:
-    'Contributed to the development and enhancement of NLP and machine learning models. Gained hands-on experience in a fast-paced, collaborative environment.',
+    'Designed and implemented an end-to-end NLP pipeline for harmful language classification using Python and classical machine learning algorithms.',
   contributions: [
-    'Developed a sentiment analysis tool using Python, improving customer feedback processing by 25%.',
-    'Assisted in deploying a machine learning model on a cloud platform, enhancing scalability.',
-    'Collaborated with a team to integrate an NLP-powered chatbot into the main application.',
+    'Performed advanced text preprocessing including tokenization, stopword removal, and lemmatization to improve model generalization.',
+    'Trained and evaluated multiple classifiers including Naive Bayes, Logistic Regression, SVM, Decision Tree, KNN, and Random Forest.',
+    'Conducted comprehensive model evaluation using Accuracy, Precision, Recall, F1-score, AUC-ROC, and Precision-Recall metrics.',
+    'Validated the system using real-world social media comment data to simulate practical content moderation scenarios.',
+    'Authored and published two research papers, one in the (UIRT) (Vol. 12, Issue 7, ISSN 2349-6002) and another in the (IJITCE) (Vol. 13, Issue 4, 2025, pp. 384-388), with official publication certificates from both journals.',
   ],
 };
 
@@ -122,15 +120,15 @@ export const achievementsData = {
   icon: Trophy,
   achievements: [
     {
-      title: '1st Place, University Hackathon 2023',
+      title: '8X Hackathon Winner',
       description:
-        'Led a team to victory by developing a prize-winning mobile application in under 24 hours.',
+        'SIH: Grand Finalist of Smart India Hackathon 2024.',
       icon: Trophy,
     },
     {
-      title: 'Dean\'s List for Academic Excellence',
+      title: 'Executive Board Member of Microsoft Learn Students Hub MLSH',
       description:
-        'Recognized for outstanding academic performance for three consecutive semesters.',
+        'Certificate Of Appreciation in Research And Development at 8th National Conference.',
       icon: GraduationCap,
     },
   ],

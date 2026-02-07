@@ -21,12 +21,6 @@ export function Hero() {
             {heroData.bio}
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg">
-              <Link href={heroData.cta.href}>
-                <BrainCircuit className="-ml-1 mr-2 h-5 w-5" />
-                {heroData.cta.text}
-              </Link>
-            </Button>
             <div className="flex gap-x-4">
               {heroData.socials.map((social) => (
                 <Button
