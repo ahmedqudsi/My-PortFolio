@@ -52,7 +52,7 @@ export function Skills() {
             className="w-full max-w-5xl"
           >
             <div className="flex justify-center">
-              <TabsList className="grid w-full max-w-3xl grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+              <TabsList className="h-auto flex-wrap">
                 {skillsData.categories.map((category) => (
                   <TabsTrigger
                     key={category.name}
@@ -68,7 +68,7 @@ export function Skills() {
               <TabsContent key={category.name} value={category.name}>
                 <Card className="mt-6 border-none bg-transparent shadow-none">
                   <CardContent className="p-2 sm:p-6">
-                    <div className="grid grid-cols-2 justify-items-center gap-x-4 gap-y-10 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+                    <div className="grid grid-cols-2 justify-center justify-items-center gap-x-4 gap-y-10 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
                       {category.skills.map((skill) => (
                         <SkillCircle
                           key={skill.name}
