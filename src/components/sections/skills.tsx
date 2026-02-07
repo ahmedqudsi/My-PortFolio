@@ -9,9 +9,9 @@ import {
 } from '@/components/ui/card';
 
 const SkillCircle = ({ name, level }: { name: string; level: number }) => (
-  <div className="flex flex-col items-center gap-4 text-center">
+  <div className="group flex cursor-pointer flex-col items-center gap-4 text-center">
     <div
-      className="relative flex h-32 w-32 items-center justify-center rounded-full"
+      className="relative flex h-32 w-32 items-center justify-center rounded-full transition-all duration-300 ease-in-out group-hover:scale-105 group-hover:shadow-[0_0_25px_0px] group-hover:shadow-accent/50"
       style={{
         background: `conic-gradient(hsl(var(--accent)) ${
           level * 3.6
@@ -19,10 +19,12 @@ const SkillCircle = ({ name, level }: { name: string; level: number }) => (
       }}
     >
       <div className="absolute flex h-[110px] w-[110px] items-center justify-center rounded-full bg-card">
-        <span className="text-2xl font-bold text-primary">{level}%</span>
+        <span className="text-2xl font-bold text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          {level}%
+        </span>
       </div>
     </div>
-    <p className="font-semibold text-foreground">{name}</p>
+    <p className="font-semibold text-foreground transition-colors duration-300 group-hover:text-accent">{name}</p>
   </div>
 );
 
