@@ -25,12 +25,12 @@ export const heroData = {
   socials: [
     {
       name: 'GitHub',
-      url: 'https://github.com',
+      url: 'https://github.com/ahmedqudsi',
       icon: Github,
     },
     {
       name: 'LinkedIn',
-      url: 'https://linkedin.com',
+      url: 'https://www.linkedin.com/in/ahmed-qudsi/',
       icon: Linkedin,
     },
   ],
@@ -41,7 +41,7 @@ export const experienceData = {
   icon: Briefcase,
   company: 'Axis Technologies',
   role: 'AIML Developer',
-  duration: 'Nov 2025 - Present',
+  duration: 'Nov 2023 - Present',
   description:
     'Designed and implemented an end-to-end NLP pipeline for harmful language classification using Python and classical machine learning algorithms.',
   contributions: [
@@ -49,7 +49,7 @@ export const experienceData = {
     'Trained and evaluated multiple classifiers including Naive Bayes, Logistic Regression, SVM, Decision Tree, KNN, and Random Forest.',
     'Conducted comprehensive model evaluation using Accuracy, Precision, Recall, F1-score, AUC-ROC, and Precision-Recall metrics.',
     'Validated the system using real-world social media comment data to simulate practical content moderation scenarios.',
-    'Authored and published two research papers, one in the (UIRT) (Vol. 12, Issue 7, ISSN 2349-6002) and another in the (IJITCE) (Vol. 13, Issue 4, 2025, pp. 384-388), with official publication certificates from both journals.',
+    'Authored and published two research papers, one in the (UIRT) (Vol. 12, Issue 7, ISSN 2349-6002) and another in the (IJITCE) (Vol. 13, Issue 4, 2023, pp. 384-388), with official publication certificates from both journals.',
   ],
 };
 
