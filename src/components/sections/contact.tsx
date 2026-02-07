@@ -2,12 +2,15 @@
 
 import { contactData, heroData } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Linkedin } from 'lucide-react';
+import { Github, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 
 export function Contact() {
   const linkedinProfile = heroData.socials.find(
     (social) => social.name === 'LinkedIn'
+  );
+  const githubProfile = heroData.socials.find(
+    (social) => social.name === 'GitHub'
   );
 
   return (
@@ -20,7 +23,7 @@ export function Contact() {
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
             {contactData.description}
           </p>
-          <div className="mt-10 flex justify-center">
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
             {linkedinProfile && (
               <Button asChild size="lg">
                 <Link
@@ -30,6 +33,18 @@ export function Contact() {
                 >
                   <Linkedin className="mr-2 h-5 w-5" />
                   Connect on LinkedIn
+                </Link>
+              </Button>
+            )}
+            {githubProfile && (
+              <Button asChild size="lg" variant="outline">
+                <Link
+                  href={githubProfile.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Github className="mr-2 h-5 w-5" />
+                  Follow on GitHub
                 </Link>
               </Button>
             )}
