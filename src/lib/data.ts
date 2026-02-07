@@ -102,7 +102,7 @@ export const skillsData = {
     {
       name: 'Web Development',
       skills: [
-        { name: 'React', level: 94 },
+        { name: 'React', level: 98 },
         { name: 'Next.js', level: 43 },
         { name: 'Node.js', level: 41 },
         { name: 'Django', level: 84 },
@@ -117,9 +117,6 @@ export const skillsData = {
         { name: 'Pandas', level: 92 },
         { name: 'Scikit-Learn', level: 87 },
         { name: 'Matplotlib', level: 81 },
-        { name: 'NLTK', level: 79 },
-        { name: 'Data Science', level: 91 },
-        { name: 'Artificial Intelligence', level: 86 },
       ],
     },
     {
@@ -133,11 +130,13 @@ export const skillsData = {
       ],
     },
     {
-      name: 'CS Fundamentals',
+      name: 'CSE funfamentals',
       skills: [
         { name: 'Operating System', level: 83 },
         { name: 'Networking', level: 77 },
         { name: 'Database Theory', level: 87 },
+        { name: 'Data Science', level: 91 },
+        { name: 'Artificial Intelligence', level: 86 },
       ],
     },
   ],
