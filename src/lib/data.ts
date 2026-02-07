@@ -23,9 +23,9 @@ const profileImage = PlaceHolderImages.find(
 );
 
 export const heroData = {
-  name: 'Ahmed Qudsi',
+  name: 'Ahmed Qudsi Ghouse Ali Khan',
   title: 'Software Developer & AI Enthusiast',
-  bio: 'A software developer and AI enthusiast specializing in full-stack development and machine learning.',
+  bio: 'A software developer and AI enthusiast specializing in full-stack development and machine learning, with a passion for creating innovative solutions.',
   profileImage,
   socials: [
     {
@@ -94,26 +94,50 @@ export const skillsData = {
       name: 'Programming Languages',
       skills: [
         { name: 'Python', level: 95 },
-        { name: 'TypeScript', level: 90 },
         { name: 'JavaScript', level: 90 },
+        { name: 'TypeScript', level: 85 },
         { name: 'SQL', level: 85 },
       ],
     },
     {
-      name: 'Web Technologies',
+      name: 'Web Development',
       skills: [
         { name: 'React', level: 90 },
         { name: 'Next.js', level: 85 },
         { name: 'Node.js', level: 80 },
-        { name: 'Firebase', level: 85 },
+        { name: 'Django', level: 80 },
+        { name: 'HTML', level: 95 },
+        { name: 'CSS', level: 90 },
       ],
     },
     {
-      name: 'Databases & Other',
+      name: 'Data Science & ML',
+      skills: [
+        { name: 'Numpy', level: 90 },
+        { name: 'Pandas', level: 90 },
+        { name: 'Scikit-Learn', level: 85 },
+        { name: 'Matplotlib', level: 80 },
+        { name: 'NLTK', level: 80 },
+        { name: 'Data Science', level: 90 },
+        { name: 'Artificial Intelligence', level: 85 },
+      ],
+    },
+    {
+      name: 'Databases, Cloud & DevOps',
       skills: [
         { name: 'MySQL', level: 85 },
-        { name: 'MongoDB', level: 75 },
-        { name: 'Git', level: 95 },
+        { name: 'NoSQL', level: 75 },
+        { name: 'Firebase', level: 85 },
+        { name: 'AWS', level: 70 },
+        { name: 'Git & GitHub', level: 95 },
+      ],
+    },
+    {
+      name: 'CS Fundamentals',
+      skills: [
+        { name: 'Operating System', level: 80 },
+        { name: 'Networking', level: 75 },
+        { name: 'Database Theory', level: 85 },
       ],
     },
   ],

@@ -3,9 +3,9 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Ahmed Qudsi | Portfolio',
+  title: 'Ahmed Qudsi Ghouse Ali Khan | Portfolio',
   description:
-    'The personal portfolio of Ahmed Qudsi, showcasing projects and skills in software development, NLP, and machine learning.',
+    'The personal portfolio of Ahmed Qudsi Ghouse Ali Khan, showcasing projects and skills in software development, NLP, and machine learning.',
 };
 
 export default function RootLayout({

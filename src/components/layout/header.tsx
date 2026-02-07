@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { navLinks, heroData } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { BrainCircuit, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import {
   Sheet,
   SheetContent,
@@ -68,8 +68,7 @@ export function Header() {
     >
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <BrainCircuit className="h-6 w-6 text-primary" />
-          <span className="text-lg font-bold text-primary">Ahmed Qudsi</span>
+          <span className="text-lg font-bold text-primary">{heroData.name}</span>
         </Link>
 
         <nav className="hidden md:block">
@@ -89,8 +88,7 @@ export function Header() {
                 <nav className="flex h-full flex-col">
                   <div className="flex items-center justify-between border-b pb-4">
                      <Link href="/" className="flex items-center gap-2">
-                      <BrainCircuit className="h-6 w-6 text-primary" />
-                      <span className="text-lg font-bold text-primary">Ahmed Qudsi</span>
+                      <span className="text-lg font-bold text-primary">{heroData.name}</span>
                     </Link>
                     <SheetClose asChild>
                        <Button variant="ghost" size="icon">
