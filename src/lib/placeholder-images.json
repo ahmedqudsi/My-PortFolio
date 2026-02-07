@@ -11,6 +11,12 @@
       "description": "Visual representation of the recommendation system logic.",
       "imageUrl": "https://images.unsplash.com/photo-1738082956257-06cde4444b1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwZ3JhcGh8ZW58MHx8fHwxNzcwMzYwNDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data graph"
+    },
+    {
+      "id": "profile-picture",
+      "description": "Ahmed Qudsi profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZmVzc2lvbmFsJTIwbWFsZSUyMHByb2ZpbGV8ZW58MHx8MHx8fDA%3D",
+      "imageHint": "profile picture"
     }
   ]
 }

@@ -18,10 +18,15 @@ export const navLinks = [
   { name: 'Contact', href: '#contact' },
 ];
 
+const profileImage = PlaceHolderImages.find(
+  (img) => img.id === 'profile-picture'
+);
+
 export const heroData = {
   name: 'Ahmed Qudsi',
   title: 'Software Developer & AI Enthusiast',
-  bio: 'Passionate about leveraging technology to build innovative solutions. Experienced in full-stack development, Natural Language Processing, and Machine Learning.',
+  bio: 'A software developer and AI enthusiast specializing in full-stack development and machine learning.',
+  profileImage,
   socials: [
     {
       name: 'GitHub',
