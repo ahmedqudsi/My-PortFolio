@@ -62,6 +62,12 @@ const neuroCareImage = PlaceHolderImages.find(
   (img) => img.id === 'neurocare-project'
 );
 const recSysImage = PlaceHolderImages.find((img) => img.id === 'recsys-project');
+const spamDetectionImage = PlaceHolderImages.find(
+  (img) => img.id === 'spam-detection-project'
+);
+const toxicCommentImage = PlaceHolderImages.find(
+  (img) => img.id === 'toxic-comment-project'
+);
 
 export const projectsData = {
   title: 'Personal Projects',
@@ -82,6 +88,23 @@ export const projectsData = {
       technologies: ['Python', 'Pandas', 'Scikit-learn', 'MySQL'],
       githubUrl: 'https://github.com/ahmedqudsi/Recommendation-System',
       image: recSysImage,
+    },
+    {
+      name: 'Email Spam Detection',
+      description:
+        'A machine learning model to detect and classify spam emails, built using natural language processing techniques.',
+      technologies: ['Python', 'NLP', 'Scikit-learn'],
+      githubUrl: 'https://github.com/ahmedqudsi/Spam-Email-Detection',
+      image: spamDetectionImage,
+    },
+    {
+      name: 'Toxic Comment Classification',
+      description:
+        'An intelligent system to classify toxic comments from online platforms, promoting healthier online conversations.',
+      technologies: ['Python', 'NLP', 'Machine Learning'],
+      githubUrl:
+        'https://github.com/ahmedqudsi/Intelligent-Classification-Toxic-Comment',
+      image: toxicCommentImage,
     },
   ],
 };

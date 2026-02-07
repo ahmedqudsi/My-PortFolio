@@ -13,6 +13,18 @@
       "imageHint": "data graph"
     },
     {
+      "id": "spam-detection-project",
+      "description": "Illustration of an email inbox with spam filtering.",
+      "imageUrl": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbWFpbCUyMGluYm94fGVufDB8fHx8MTc3MDQ3Mjg3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "email inbox"
+    },
+    {
+      "id": "toxic-comment-project",
+      "description": "Abstract representation of comment classification.",
+      "imageUrl": "https://images.unsplash.com/photo-1673515335188-79a859a375fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBjb21tZW50c3xlbnwwfHx8fDE3NzA0NzI4NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online comments"
+    },
+    {
       "id": "profile-picture",
       "description": "Ahmed Qudsi profile picture",
       "imageUrl": "/images/profile pic/profile.jpeg",
