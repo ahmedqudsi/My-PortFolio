@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "neurocare-project",
+      "description": "Screenshot of the NeuroCare application interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1674027444636-ce7379d51252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxicmFpbiUyMG5ldHdvcmt8ZW58MHx8fHwxNzcwNDAxMjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brain network"
+    },
+    {
+      "id": "recsys-project",
+      "description": "Visual representation of the recommendation system logic.",
+      "imageUrl": "https://images.unsplash.com/photo-1738082956257-06cde4444b1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwZ3JhcGh8ZW58MHx8fHwxNzcwMzYwNDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data graph"
+    }
+  ]
 }
