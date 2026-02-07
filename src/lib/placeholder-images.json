@@ -3,7 +3,7 @@
     {
       "id": "neurocare-project",
       "description": "Screenshot of the NeuroCare application interface.",
-      "imageUrl": "/images/Neuro Pic/Neuro.png",
+      "imageUrl": "/images/Neuro%20Pic/Neuro.png",
       "imageHint": "brain network"
     },
     {
@@ -15,7 +15,7 @@
     {
       "id": "profile-picture",
       "description": "Ahmed Qudsi profile picture",
-      "imageUrl": "/images/profile pic/qudsi Photo.jpeg",
+      "imageUrl": "/images/profile%20pic/qudsi%20Photo.jpeg",
       "imageHint": "professional man"
     }
   ]
