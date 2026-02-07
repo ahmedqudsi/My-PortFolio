@@ -109,7 +109,6 @@ export const skillsData = {
         { name: 'MySQL', level: 85 },
         { name: 'MongoDB', level: 75 },
         { name: 'Git', level: 95 },
-        { name: 'Docker', level: 70 },
       ],
     },
   ],
@@ -121,14 +120,25 @@ export const achievementsData = {
   achievements: [
     {
       title: '8X Hackathon Winner',
+      description: 'Recognized for performance in multiple hackathons.',
+      icon: Trophy,
+    },
+    {
+      title: 'SIH: Grand Finalist of Smart India Hackathon 2024',
       description:
-        'SIH: Grand Finalist of Smart India Hackathon 2024.',
+        'Achieved the grand finalist position in a national-level hackathon.',
       icon: Trophy,
     },
     {
       title: 'Executive Board Member of Microsoft Learn Students Hub MLSH',
       description:
-        'Certificate Of Appreciation in Research And Development at 8th National Conference.',
+        'Served as an executive board member, contributing to the student community.',
+      icon: GraduationCap,
+    },
+    {
+      title: 'Certificate of Appreciation in Research and Development',
+      description:
+        'Awarded at the 8th National Conference for contributions to R&D.',
       icon: GraduationCap,
     },
   ],

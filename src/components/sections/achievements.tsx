@@ -18,9 +18,9 @@ export function Achievements() {
           <div className="-my-8 divide-y divide-border">
             {achievementsData.achievements.map((achievement) => (
               <div key={achievement.title} className="py-8">
-                <div className="group flex cursor-pointer items-center gap-x-4">
+                <div className="group flex cursor-pointer items-start gap-x-4">
                   <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 transition-all duration-300 ease-in-out group-hover:scale-110 group-hover:bg-accent">
-                    <Trophy
+                    <achievement.icon
                       className="h-6 w-6 text-primary transition-colors duration-300 group-hover:text-accent-foreground"
                       aria-hidden="true"
                     />
